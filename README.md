@@ -5,6 +5,7 @@ Senior C#/.NET engineer in London. I work on payments, distributed systems and a
 - [Motorway signs](https://github.com/Oprych22/motorway-signs-map): a live map of what England's motorway signs say, on AWS ([open it](https://signs.bromputers.co.uk))
 - [B2B ordering portal](https://github.com/Oprych22/b2b-ordering-portal): trade ordering where no buyer ever sees another's prices
 - [ai-sessions](https://github.com/Oprych22/ai-sessions): a web page to list, resume and open the Claude Code sessions on a Linux computer
+- [platform-changes](https://github.com/Oprych22/platform-changes): an MCP server that tells AI agents what changed on Apple, Google Play, GitHub and other platforms, on AWS
 
 I build these with Claude Code, and each README says how. Most of my past work is in private repositories.
 
